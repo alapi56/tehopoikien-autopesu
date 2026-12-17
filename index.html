@@ -3,136 +3,125 @@
 <html lang="fi">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tehopoikien Autopesu</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tehopoikien Autopesu | Riihimäki</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:#090c11;color:white;font-family:Arial,sans-serif}
-a{text-decoration:none;color:inherit}
-.wrap{width:90%;max-width:1200px;margin:auto}
-header{height:82px;display:flex;align-items:center}
-nav{display:flex;justify-content:space-between;align-items:center;width:100%}
-.logo{font-size:21px;font-weight:900}
-.logo span{color:#1685ff}
-.menu{display:flex;gap:25px;font-size:14px}
-.btn{display:inline-block;background:#087cff;padding:14px 23px;border-radius:5px;font-weight:bold}
-.hero{min-height:680px;display:flex;align-items:center;background:linear-gradient(90deg,#05080ef0,#05080e65),url('https://cdn.prod.website-files.com/64aee0e67bcad037b478349c/64cab2b910da5f23ec93f5d1_IMG_0928.jpg') center/cover}
-.hero-content{max-width:650px;padding:90px 0}
-.hero small{color:#1685ff;letter-spacing:4px}
-h1{font-size:clamp(45px,7vw,76px);line-height:1.05;margin:22px 0}
-h1 span{color:#1685ff}
-.hero p{font-size:18px;color:#ddd;line-height:1.8;margin-bottom:28px}
-section{padding:85px 0}
-.heading{text-align:center;margin-bottom:40px}
-.heading small{color:#1685ff;letter-spacing:3px}
-.heading h2{font-size:40px;margin:12px}
-.heading p{color:#aaa}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.card{background:#121923;border:1px solid #263344;border-radius:9px;overflow:hidden}
-.card img{width:100%;height:250px;object-fit:cover}
-.card-content{padding:23px}
-.card h3{font-size:22px;margin-bottom:10px}
-.card p{color:#aaa;line-height:1.7}
-.about{background:#111923}
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
-.about img{width:100%;height:420px;object-fit:cover;border-radius:9px}
-.about h2{font-size:40px;margin:15px 0}
-.about p{color:#bbb;line-height:1.8;margin-bottom:25px}
-.contact{text-align:center;background:#101b29}
-.contact h2{font-size:40px;margin-bottom:15px}
-.contact p{color:#bbb;margin-bottom:25px}
-footer{text-align:center;padding:30px;color:#888}
+body{font-family:Arial,sans-serif;background:#080b10;color:#fff;line-height:1.6}
+header{height:75px;padding:0 8%;display:flex;align-items:center;justify-content:space-between;background:#0d121b;border-bottom:1px solid #202b3b}
+.logo{font-size:21px;font-weight:900;letter-spacing:1px}
+.logo span{color:#168cff}
+nav a{color:#ddd;text-decoration:none;margin-left:25px;font-size:14px}
+.hero{min-height:570px;padding:90px 8%;display:flex;align-items:center;background:linear-gradient(90deg,rgba(5,9,15,.96),rgba(5,9,15,.5)),url('https://cdn.prod.website-files.com/64aee0e67bcad037b478349c/64cab2b910da5f23ec93f5d1_IMG_0928.jpg') center/cover}
+.hero-content{max-width:650px}
+.tag{color:#168cff;font-weight:bold;text-transform:uppercase;letter-spacing:3px;font-size:13px}
+h1{font-size:clamp(38px,6vw,65px);line-height:1.08;margin:20px 0}
+.hero p{color:#c3cbd6;font-size:18px;max-width:540px}
+.btn{display:inline-block;margin-top:30px;background:#168cff;color:white;padding:14px 27px;text-decoration:none;font-weight:bold;border-radius:5px}
+section{padding:85px 8%}
+.section-title{text-align:center;margin-bottom:45px}
+.section-title h2{font-size:36px}
+.section-title p{color:#9ba8b8;margin-top:8px}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.service{background:#111925;border:1px solid #253246;border-radius:9px;overflow:hidden}
+.service img{width:100%;height:220px;object-fit:cover;display:block}
+.service-content{padding:23px}
+.service h3{font-size:21px;margin-bottom:10px}
+.service p{color:#aeb9c8;font-size:15px}
+.about{background:#0e1520;display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+.about img{width:100%;height:360px;object-fit:cover;border-radius:9px}
+.about h2{font-size:36px;margin-bottom:18px}
+.about p{color:#b4bfce;margin-bottom:14px}
+.contact{text-align:center}
+.contact p{color:#b4bfce;margin-top:12px}
+footer{padding:25px 8%;text-align:center;background:#05080d;color:#788493;font-size:13px}
 @media(max-width:750px){
-.menu{display:none}
-.cards{grid-template-columns:1fr}
-.about-grid{grid-template-columns:1fr}
-.hero{min-height:580px}
-.about img{height:280px}
+header{padding:0 5%}
+nav a{margin-left:10px;font-size:12px}
+.hero{padding:75px 6%;min-height:500px}
+section{padding:65px 6%}
+.services{grid-template-columns:1fr}
+.about{grid-template-columns:1fr}
+.about img{height:260px}
 }
 </style>
 </head>
 <body>
 
 <header>
-<nav class="wrap">
 <div class="logo">TEHOPOIKIEN <span>AUTOPESU</span></div>
-<div class="menu">
-<a href="#alku">Etusivu</a>
+<nav>
 <a href="#palvelut">Palvelut</a>
 <a href="#meista">Meistä</a>
 <a href="#yhteys">Yhteystiedot</a>
-</div>
-<a class="btn" href="#yhteys">Ota yhteyttä</a>
 </nav>
 </header>
 
-<main>
-<div class="hero" id="alku">
-<div class="wrap">
+<div class="hero">
 <div class="hero-content">
-<small>PREMIUM CAR CARE · RIIHIMÄKI</small>
-<h1>Autollesi <span>ansaitsema</span> kiilto.</h1>
-<p>Huolellista autonhoitoa, pesua ja ammattimaista maalipinnan kiillotusta.</p>
-<a class="btn" href="#yhteys">Kysy vapaita aikoja →</a>
-</div>
+<div class="tag">Autonpesu ja autonhoito · Riihimäki</div>
+<h1>Autollesi uudenveroinen kiilto.</h1>
+<p>Huolellista autonpesua, puhdistusta ja kiillotusta. Pidämme huolta autostasi laadukkaalla työnjäljellä.</p>
+<a class="btn" href="#yhteys">Ota yhteyttä</a>
 </div>
 </div>
 
 <section id="palvelut">
-<div class="wrap">
-<div class="heading">
-<small>PALVELUMME</small>
-<h2>Autonhoitoa huolella</h2>
-<p>Autollesi siisti ja viimeistelty ulkonäkö.</p>
+<div class="section-title">
+<h2>Palvelumme</h2>
+<p>Auton puhdistusta ja viimeistelyä ammattitaidolla.</p>
 </div>
-<div class="cards">
-<div class="card">
-<img src="https://palautomotive.com/cdn/shop/articles/Exterior.webp?v=1718296804" alt="Auton käsinpesu">
-<div class="card-content">
+
+<div class="services">
+<div class="service">
+<img src="https://chiclaveauto.com/assets/exterior-DPj8EeQX.jpg" alt="Auton käsinpesu">
+<div class="service-content">
 <h3>Auton käsinpesu</h3>
-<p>Huolellinen auton ulkopintojen puhdistus.</p>
+<p>Auton huolellinen pesu ja puhdistus, jotta ajoneuvosi näyttää jälleen siistiltä.</p>
 </div>
 </div>
-<div class="card">
-<img src="https://cdn.prod.website-files.com/64aee0e67bcad037b478349c/64cab2b910da5f23ec93f5d1_IMG_0928.jpg" alt="Auton myllytys">
-<div class="card-content">
-<h3>Maalipinnan myllytys</h3>
-<p>Auton maalipinnan kiillotus ja viimeistely.</p>
+
+<div class="service">
+<img src="https://cdn.prod.website-files.com/64aee0e67bcad037b478349c/64cab2b910da5f23ec93f5d1_IMG_0928.jpg" alt="Auton koneellinen kiillotus">
+<div class="service-content">
+<h3>Myllytys ja kiillotus</h3>
+<p>Maalipinnan kiillotus, joka auttaa palauttamaan auton syvän kiillon.</p>
 </div>
 </div>
-<div class="card">
+
+<div class="service">
 <img src="https://www.washmeplease.eu/site/assets/files/3092/handwas.png" alt="Auton pesu">
-<div class="card-content">
-<h3>Auton puhdistus</h3>
-<p>Auton pintojen huolellinen puhdistus.</p>
-</div>
+<div class="service-content">
+<h3>Ulkopesu</h3>
+<p>Auton ulkopintojen puhdistus ja huolellinen viimeistely.</p>
 </div>
 </div>
 </div>
 </section>
 
 <section class="about" id="meista">
-<div class="wrap about-grid">
-<img src="https://nyadi.edu/wp-content/uploads/2025/02/GettyImages-1517092587.jpg" alt="Maalipinnan kiillotus">
 <div>
-<small style="color:#1685ff">TEHOPOIKIEN AUTOPESU</small>
-<h2>Kiilto syntyy huolellisesta työstä.</h2>
-<p>Ota yhteyttä ja kysy lisää autonhoitopalveluista sekä vapaista ajoista.</p>
+<div class="tag">Tehopoikien Autopesu</div>
+<h2>Puhtaampi auto, parempi fiilis.</h2>
+<p>Panostamme huolelliseen työnjälkeen ja siihen, että jokainen auto saa ansaitsemansa käsittelyn.</p>
+<p>Ota yhteyttä ja kysy lisää palveluistamme.</p>
 <a class="btn" href="#yhteys">Ota yhteyttä</a>
 </div>
-</div>
+<img src="https://nyadi.edu/wp-content/uploads/2025/02/GettyImages-1517092587.jpg" alt="Auton kiillotus">
 </section>
 
 <section class="contact" id="yhteys">
-<div class="wrap">
-<h2>Autollesi uusi kiilto?</h2>
-<p>Kysy palveluista ja vapaista ajoista.</p>
-<a class="btn" href="tel:0456471117">Soita yritykselle</a>
+<div class="section-title">
+<h2>Ota yhteyttä</h2>
+<p>Kiinnostuitko palveluistamme? Ota yhteyttä ja kysy lisää.</p>
 </div>
+<p>Tehopoikien Autopesu · Riihimäki</p>
 </section>
-</main>
 
-<footer>TEHOPOIKIEN AUTOPESU · RIIHIMÄKI</footer>
+<footer>
+© 2026 Tehopoikien Autopesu
+</footer>
+
 </body>
 </html>
