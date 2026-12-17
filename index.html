@@ -8,108 +8,154 @@
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:#080b10;color:white;font-family:Arial,sans-serif}
+body{background:#080b10;color:#fff;font-family:Arial,sans-serif}
 a{text-decoration:none;color:inherit}
-header{background:#080b10;padding:22px 7%;display:flex;justify-content:space-between;align-items:center}
-.logo{font-size:23px;font-weight:bold}
+.wrap{width:90%;max-width:1200px;margin:auto}
+header{height:85px;display:flex;align-items:center;background:#080b10}
+nav{display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:21px;font-weight:900;letter-spacing:1px}
 .logo span{color:#1685ff}
-nav{display:flex;gap:25px;align-items:center}
-nav a:hover{color:#1685ff}
-.btn{background:#087cff;padding:14px 23px;border-radius:6px;font-weight:bold;display:inline-block}
-.hero{min-height:680px;background:linear-gradient(90deg,#05080ef0,#05080e55),url('pesu-2.png') center/cover;display:flex;align-items:center;padding:70px 8%}
-.hero-content{max-width:620px}
-.hero small{color:#1685ff;letter-spacing:3px;font-weight:bold}
-h1{font-size:65px;line-height:1.05;margin:20px 0}
+.menu{display:flex;gap:30px;font-size:14px}
+.menu a:hover{color:#1685ff}
+.btn{display:inline-block;background:#087cff;padding:15px 25px;border-radius:5px;font-weight:bold}
+.btn:hover{background:#0064d4}
+.hero{
+min-height:680px;
+display:flex;
+align-items:center;
+background:
+linear-gradient(90deg,rgba(3,7,13,.95),rgba(3,7,13,.55),rgba(3,7,13,.1)),
+url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=2000&q=85') center/cover;
+}
+.hero-content{max-width:650px;padding:90px 0}
+.hero small{color:#1685ff;letter-spacing:4px;font-weight:bold}
+h1{font-size:clamp(45px,7vw,78px);line-height:1.05;margin:25px 0}
 h1 span{color:#1685ff}
-.hero p{font-size:19px;color:#ddd;line-height:1.7;margin-bottom:28px}
-section{padding:85px 8%}
+.hero p{font-size:18px;color:#ddd;line-height:1.8;margin-bottom:30px}
+section{padding:90px 0}
 .heading{text-align:center;margin-bottom:45px}
-.heading h2{font-size:38px;margin-bottom:12px}
+.heading small{color:#1685ff;letter-spacing:3px}
+.heading h2{font-size:42px;margin:12px 0}
 .heading p{color:#aaa}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
-.card{background:#121923;border-radius:10px;overflow:hidden;border:1px solid #263344}
-.card img{width:100%;height:240px;object-fit:cover}
-.card div{padding:23px}
-.card h3{margin-bottom:10px;font-size:23px}
-.card p{color:#aaa;line-height:1.6}
-.about{background:#101720;display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
-.about img{width:100%;border-radius:10px}
-.about h2{font-size:40px;margin-bottom:20px}
+.card{background:#111923;border:1px solid #253344;border-radius:10px;overflow:hidden;transition:.3s}
+.card:hover{transform:translateY(-6px);border-color:#1685ff}
+.card img{width:100%;height:250px;object-fit:cover;display:block}
+.card-content{padding:25px}
+.card h3{font-size:23px;margin-bottom:12px}
+.card p{color:#aaa;line-height:1.7}
+.about{background:#101720}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.about img{width:100%;height:420px;object-fit:cover;border-radius:10px}
+.about h2{font-size:42px;margin:15px 0}
 .about p{color:#bbb;line-height:1.8;margin-bottom:25px}
 .contact{text-align:center;background:linear-gradient(120deg,#10243a,#080b10)}
-.contact h2{font-size:38px;margin-bottom:15px}
-.contact p{color:#bbb;margin-bottom:25px}
-footer{text-align:center;padding:30px;color:#888;border-top:1px solid #263344}
+.contact h2{font-size:42px;margin-bottom:15px}
+.contact p{color:#bbb;margin-bottom:30px}
+footer{padding:30px;text-align:center;color:#777;border-top:1px solid #222}
 @media(max-width:750px){
-nav{display:none}
-h1{font-size:45px}
-.hero{min-height:600px}
+.menu{display:none}
+header{height:70px}
+.hero{min-height:600px;background-position:60% center}
 .cards{grid-template-columns:1fr}
-.about{grid-template-columns:1fr}
-section{padding:65px 6%}
+.about-grid{grid-template-columns:1fr}
+.about img{height:280px}
+section{padding:65px 0}
 }
 </style>
 </head>
 <body>
 
 <header>
+<nav class="wrap">
 <div class="logo">TEHOPOIKIEN <span>AUTOPESU</span></div>
-<nav>
+<div class="menu">
 <a href="#alku">Etusivu</a>
 <a href="#palvelut">Palvelut</a>
 <a href="#meista">Meistä</a>
 <a href="#yhteys">Yhteystiedot</a>
-</nav>
+</div>
 <a class="btn" href="#yhteys">Ota yhteyttä</a>
+</nav>
 </header>
 
+<main>
+
 <div class="hero" id="alku">
+<div class="wrap">
 <div class="hero-content">
-<small>AUTONHOITOA RIIHIMÄELLÄ</small>
-<h1>Autollesi <span>ansaitsema</span> kiilto.</h1>
-<p>Huolellista autonhoitoa pesusta sisäpuhdistukseen ja maalipinnan kiillotukseen.</p>
+<small>PREMIUM CAR CARE</small>
+<h1>Autollesi<br><span>ansaitsema</span><br>kiilto.</h1>
+<p>Autonhoitoa huolella ja laadukkaalla lopputuloksella. Puhdas auto, kiiltävä maalipinta ja viimeistelty ulkonäkö.</p>
 <a class="btn" href="#yhteys">Kysy vapaita aikoja →</a>
+</div>
 </div>
 </div>
 
 <section id="palvelut">
+<div class="wrap">
 <div class="heading">
-<h2>Palvelumme</h2>
-<p>Autollesi huolellista käsittelyä.</p>
+<small>PALVELUMME</small>
+<h2>Autollesi parasta hoitoa</h2>
+<p>Huolellista autonhoitoa jokaiseen tarpeeseen.</p>
 </div>
+
 <div class="cards">
+
 <div class="card">
-<img src="pesu-1.png" alt="Auton pesu">
-<div><h3>Auton pesu</h3><p>Huolellinen auton ulkopintojen pesu.</p></div>
+<img src="https://images.unsplash.com/photo-1607860108855-64b1f2c8a9e3?auto=format&fit=crop&w=900&q=85" alt="Auton pesu">
+<div class="card-content">
+<h3>Auton pesu</h3>
+<p>Auton ulkopintojen huolellinen puhdistus ja viimeistely.</p>
 </div>
-<div class="card">
-<img src="myllytys.png" alt="Auton myllytys">
-<div><h3>Maalipinnan myllytys</h3><p>Auton maalipinnan kiillotusta ja kiillon palauttamista.</p></div>
 </div>
+
 <div class="card">
-<img src="pesu-2.png" alt="Auton puhdistus">
-<div><h3>Sisä- ja ulkopuhdistus</h3><p>Auton yleisilmeen siistimistä sisältä ja ulkoa.</p></div>
+<img src="https://images.pexels.com/photos/6873088/pexels-photo-6873088.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Auton kiillotus">
+<div class="card-content">
+<h3>Maalipinnan myllytys</h3>
+<p>Maalipinnan kiillotusta ja auton ulkonäön viimeistelyä.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=85" alt="Viimeistelty auto">
+<div class="card-content">
+<h3>Auton viimeistely</h3>
+<p>Auton yleisilmeen parantamista sisältä ja ulkoa.</p>
+</div>
+</div>
+
 </div>
 </div>
 </section>
 
 <section class="about" id="meista">
-<img src="myllytys.png" alt="Auton kiillotus">
+<div class="wrap about-grid">
+<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1100&q=85" alt="Viimeistelty urheiluauto">
 <div>
-<h2>Siisti jälki näkyy.</h2>
-<p>Tehopoikien Autopesu palvelee Riihimäellä. Ota yhteyttä ja kysy lisää autonhoitopalveluista.</p>
+<small style="color:#1685ff;letter-spacing:3px">TEHOPOIKIEN AUTOPESU</small>
+<h2>Laadukas lopputulos näkyy.</h2>
+<p>Huolellinen työ ja auton yksityiskohtiin panostaminen tekevät lopputuloksesta viimeistellyn. Ota yhteyttä ja kysy lisää palveluista.</p>
 <a class="btn" href="#yhteys">Ota yhteyttä</a>
+</div>
 </div>
 </section>
 
 <section class="contact" id="yhteys">
-<h2>Varataan autollesi aika?</h2>
-<p>Kysy palveluista ja vapaista ajoista.</p>
-<a class="btn" href="tel:0456471117">Soita 045 647 1117</a>
+<div class="wrap">
+<h2>Autollesi uusi kiilto?</h2>
+<p>Ota yhteyttä ja kysy palveluista sekä vapaista ajoista.</p>
+<a class="btn" href="tel:0456471117">Soita yritykselle</a>
+</div>
 </section>
 
+</main>
+
 <footer>
-TEHOPOIKIEN AUTOPESU © 2026 | RIIHIMÄKI
+<div class="wrap">
+TEHOPOIKIEN AUTOPESU · RIIHIMÄKI
+</div>
 </footer>
 
 </body>
